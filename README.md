@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about-life.svg?v=1" alt="Capabilities and interests" width="100%">
+  <img src="./assets/about-life.svg?v=2" alt="Capabilities and interests" width="100%">
 </p>
 
 <p align="center">
@@ -16,9 +16,9 @@
   <img src="assets/id-dashboard.svg?v=1" alt="Developer ID card" width="100%">
 </p>
 
-<p align="center">
-  <img src="assets/connect.svg?v=1" alt="Social links" width="100%">
-</p>
+![Connect](./assets/connect.svg?v=1)
+
+[GitHub](https://github.com/sumitpatel9507578) · [LinkedIn](https://www.linkedin.com/in/sumitpatel22) · [Instagram](https://www.instagram.com/sumit_patel_9631)
 
 ## Projects
 
